@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Think³ - Mathematics, Physics and Computer Science">
+    <title>Think³ | Explore. Think. Solve.</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b1020;
+            color: #f1f5f9;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            border-bottom: 1px solid #263047;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .logo span {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px 90px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 8vw, 76px);
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: 17px;
+        }
+
+        .hero a {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0b1020;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .subjects {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .subject {
+            background: #151e32;
+            border: 1px solid #263047;
+            border-radius: 12px;
+            padding: 28px;
+            transition: transform 0.2s;
+        }
+
+        .subject:hover {
+            transform: translateY(-5px);
+        }
+
+        .subject h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .subject p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .schedule {
+            text-align: center;
+            background: #111a2d;
+        }
+
+        .schedule p {
+            color: #94a3b8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            border-top: 1px solid #263047;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .subjects {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 75px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Think<span>³</span></div>
+
+        <nav>
+            <a href="#home">Baş sahypa</a>
+            <a href="#subjects">Ylymlar</a>
+            <a href="#schedule">Tertip</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Think<span>³</span></h1>
+
+            <p>
+                Explore. Think. Solve.
+                Üç ylym ugry, täze pikirler we gyzykly meseleler.
+            </p>
+
+            <a href="#subjects">Başlamak</a>
+        </section>
+
+        <section id="subjects">
+            <h2 class="section-title">Üç ylym ugry</h2>
+
+            <div class="subjects">
+
+                <article class="subject">
+                    <h3>Mathematics</h3>
+                    <p>
+                        Logiki pikirlenişiňi ösdür we matematiki
+                        meseleleriň çözgütlerini tap.
+                    </p>
+                </article>
+
+                <article class="subject">
+                    <h3>Physics</h3>
+                    <p>
+                        Tebigatyň kanunlaryny öwren we fiziki
+                        hadysalara başgaça göz aýla.
+                    </p>
+                </article>
+
+                <article class="subject">
+                    <h3>Computer Science</h3>
+                    <p>
+                        Algorithms, logic and problem solving.
+                        Sanly dünýäniň mümkinçiliklerini öwren.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="schedule" id="schedule">
+            <h2 class="section-title">Hepdelik tertip</h2>
+            <p>Duşenbe — Juma</p>
+            <p>Meseläni çöz, jogabyňy iber we pikirlenişiňi ösdür!</p>
+        </section>
+    </main>
+
+    <footer>
+        Think³ — Explore. Think. Solve.
+    </footer>
+
+</body>
+</html>
